@@ -163,7 +163,7 @@ import PostHog
         
         ASWebAuthenticationSessionWebBrowserSessionManager.shared.sessionHandler = self
         
-        #if !PHI_OSS_BUILD && !ATHENA_CANARY_TRIAL
+        #if !PHI_OSS_BUILD
         setupSparkle()
         #endif
         setupKinfisherCache()
